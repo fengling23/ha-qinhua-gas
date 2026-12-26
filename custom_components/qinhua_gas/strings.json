@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "秦华燃气",
+        "description": "填写微信微网厅链接里 openid= 后面那串字符。只读访问，不会控阀、写表或缴费。",
+        "data": {
+          "openid": "openid",
+          "poll_minutes": "轮询间隔（分钟）"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新授权",
+        "description": "openid 已失效，请重新从微网厅链接获取后填写。",
+        "data": {
+          "openid": "openid"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "授权失败，openid 可能已失效",
+      "cannot_connect": "连接秦华接口失败，请稍后重试",
+      "no_card": "该 openid 下没有绑定燃气卡"
+    },
+    "abort": {
+      "already_configured": "该 openid 已经配置过了"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "轮询设置",
+        "data": {
+          "poll_minutes": "轮询间隔（分钟，30-1440）"
+        }
+      }
+    }
+  }
+}
